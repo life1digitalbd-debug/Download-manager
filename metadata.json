@@ -1,0 +1,6 @@
+{
+  "name": "Universal Browser & Download Manager",
+  "description": "A responsive web browser and download manager with URL navigation, media inspection, long-press image actions, resumable downloads, and Android native bridge integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
